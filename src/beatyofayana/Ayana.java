@@ -8,5 +8,6 @@ public class Ayana {
         System.out.println("Ayana4");
         System.out.println("Ayana5");
         System.out.println("Ayana6");
+        System.out.println("Ayana7");
     }
 }
