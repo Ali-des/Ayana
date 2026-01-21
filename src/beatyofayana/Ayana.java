@@ -12,5 +12,6 @@ public class Ayana {
         System.out.println("Ayana8");
         System.out.println("Ayana9");
         System.out.println("Ayana10");
+        System.out.println(new Object()=ejfb);
     }
 }
